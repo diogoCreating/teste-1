@@ -1,0 +1,14 @@
+body {
+    background-color: whitesmoke;
+    color: #000
+}
+
+strong{
+    color: #005BAC;
+    border: 1px solid #005BAC;
+    padding: 10px;
+}
+img {
+    width: 60%;
+    height: auto;
+}
